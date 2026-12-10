@@ -1,57 +1,44 @@
+# 💰 Personal Expense Tracker
 
-# Personal Expense Tracker 💰
+A simple and interactive web application to record daily expenses, organise spending by category and calculate total expenses. Built using HTML, CSS and JavaScript.
 
-A simple and interactive Personal Expense Tracker built using HTML, CSS, and JavaScript.
+## ✨ Features
 
-This project helps users manage their daily expenses, track spending, and calculate total expenses easily.
+- Add new expenses with a name, amount and category.
+- Delete expenses.
+- Choose from Food, Travel, Shopping, Education and Other categories.
+- Automatically calculate the total expenses.
+- Save expense records in browser Local Storage.
+- Restore saved expenses when the page is refreshed.
+- Responsive user interface.
 
-## Features
-
-- Add new expenses
-- Delete expenses
-- Select expense categories
-- Calculate total expenses automatically
-- Save expense details using Browser Local Storage
-- Retain saved expenses after refreshing the page
-- Responsive user interface
-
-## Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - Browser Local Storage
 
-## Expense Categories
+## 📂 Project Structure
 
-- Food
-- Travel
-- Shopping
-- Education
-- Other
+- `index.html` – Page structure and expense form
+- `style.css` – Page styling
+- `script.js` – Expense management and total calculation
 
-## How to Run
+## 💻 Run Locally
 
-1. Download or clone this repository.
+1. Clone or download this repository.
 2. Open the project folder.
-3. Open `index.html` in your web browser.
+3. Open `index.html` in your browser.
 4. Add expenses and manage your spending.
 
-## Project Structure
+No additional installation is required.
 
-```text
-personal-expense-tracker/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+## 👩‍💻 Author
 
-## Author
-
-B.Tech Student | Aspiring Software Developer
+**Sowmya**  
+B.Tech – Computer Science and Engineering (AI & ML)
 
 ---
 
-Built with ❤️ using HTML, CSS, and JavaScript.
+Built with ❤️ using HTML, CSS and JavaScript.
